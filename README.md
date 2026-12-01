@@ -43,7 +43,7 @@ contamination control, and food safety compliance.
 
 **Graduate Research Assistant & Instructor**, Texas A&M University (2021–2026)
 - Food microbiology and produce safety research
-- Instructor, FSTC 606 *Microbiology of Food*; Teaching Assistant, FSTC 201, Food Science
+- Instructor, Microbiology of Food; Teaching Assistant, Food Science
 
 **Food Safety Specialist / Food Inspector**, Tehran University of Medical Science (2013–2020)
 - Inspected food manufacturing facilities (prepared foods, baby foods, meat products, supplements)
