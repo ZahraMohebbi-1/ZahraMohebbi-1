@@ -32,8 +32,7 @@ contamination control, and food safety compliance.
 - **Listeria cross-contamination in avocado dry-pack lines:** transfer between fresh avocados
   and food-contact surfaces ( like: stainless steel, polypropylene, ...), using microbiological, molecular,
   and surface-characterization methods (PCR/qPCR, SEM, AFM)
-- **Onion contamination (Texas A&M AgriLife):** led day-to-day lab execution
-  for a study of *E. coli* and *Salmonella* in Texas-grown onions under different soil and water conditions
+- **Onion contamination (Texas A&M AgriLife):** Study of *E. coli* and *Salmonella* in Texas-grown onions under different soil and water conditions
 - **Banana peel fermentation:** lactic acid bacteria fermentation of food-processing byproducts
   for food-waste valorization
 
